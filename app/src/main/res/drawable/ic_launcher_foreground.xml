@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield silhouette inside 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26L30,36V53C30,68.2 40.2,82.1 54,86C67.8,82.1 78,68.2 78,53V36L54,26Z" />
+    <!-- Inner architectural shield cutout -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,32L36,39.5V52.8C36,64.8 43.7,75.8 54,79.2C64.3,75.8 72,64.8 72,52.8V39.5L54,32Z" />
+    <!-- Emerald verification checkmark / K-wing stroke -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M49.5,63.5L41.5,55.5L45.2,51.8L49.5,56.1L62.8,42.8L66.5,46.5L49.5,63.5Z" />
+</vector>

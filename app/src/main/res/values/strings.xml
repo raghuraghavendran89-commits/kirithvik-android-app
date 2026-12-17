@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Kirithvik</string>
+    <string name="brand_full_name">Kirithvik Consultancy</string>
+    <string name="brand_subtitle">Quality Engineering, Test Automation &amp; Talent Enablement</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_audit">QA Audit</string>
+    <string name="nav_academy">Academy</string>
+    <string name="cta_book_consultation">Book Consultation</string>
+    <string name="cta_request_proposal">Request Proposal</string>
+    <string name="cta_saved_inquiries">Inquiries</string>
+    <string name="cd_brand_emblem">Kirithvik Consultancy quality engineering emblem</string>
+    <string name="cd_close_dialog">Close</string>
+    <string name="cd_expand_details">Toggle details</string>
+    <string name="cd_share_brief">Share brief</string>
+    <string name="cd_send_email">Send inquiry via email</string>
+    <string name="cd_delete_inquiry">Delete inquiry</string>
+</resources>
